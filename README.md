@@ -1,7 +1,7 @@
 
 # Hi, I'm Ricardo Luis Tritzant Mesa 👋
 
-### PhD Researcher in Engineering Sciences | Electrical Engineering
+### PhD Researcher in Engineering Sciences | Automation Engineering
 
 I'm an Automatic Engineer and PhD Researcher at the **Universidad Nacional de Río Cuarto (UNRC)**, Argentina, and a member of the **Grupo de Electrónica Aplicada (GEA)**.
 
